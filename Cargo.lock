@@ -683,8 +683,7 @@ dependencies = [
 [[package]]
 name = "libnice"
 version = "0.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d11cf9ef4788e01947486e02cc4e9462462cbeb79bed0cfc0d007d0ba3f76955"
+source = "git+https://github.com/firmwarecostum/libnice?rev=0207e51#0207e51c2aaf9a82bf9f4c02137daa3c3503ce34"
 dependencies = [
  "futures 0.3.4",
  "glib",
@@ -698,8 +697,7 @@ dependencies = [
 [[package]]
 name = "libnice-sys"
 version = "0.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "07fa928220ba7e4b9f7b9a3431e1442b4cacd5e2ed178fe15a06f5b50b686579"
+source = "git+https://github.com/firmwarecostum/libnice-sys?rev=2ff2c1d#2ff2c1dfe1c0b45fc3a99a14b6b18961d64619ea"
 dependencies = [
  "bindgen",
  "gio-sys",
